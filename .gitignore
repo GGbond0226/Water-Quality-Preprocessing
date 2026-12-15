@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Research data
+data/
+raw_data/
+processed_data/
+
+# Experimental outputs
+outputs/
+results/
+logs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local configuration
+.env
+
+# System files
+.DS_Store
+Thumbs.db
